@@ -94,3 +94,4 @@ npx expo start
 ## License
 
 Proprietary — All rights reserved.
+# Chat-App
